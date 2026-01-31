@@ -1,0 +1,7 @@
+{
+  "name": "FruitScan AI",
+  "description": "A smart fruit identification app that provides health benefits and nutritional info using Gemini AI. Scan your fruit to live a healthier life.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
